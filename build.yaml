@@ -19,3 +19,5 @@ include:
     shield: taira_right
   - board: nice_nano_v2
     shield: settings_reset
+  - board: nrfmicro_13
+    shield: settings_reset
